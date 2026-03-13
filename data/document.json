@@ -1,0 +1,6 @@
+[
+    "Cisco Firepower uses token-based authentication via the /api/v1/auth endpoint.",
+    "Cisco FTD requires an API key passed in the header as X-Auth-Token.",
+    "To retrieve user roles in Firepower, query the /api/v1/roles endpoint.",
+    "The system supports a maximum of 50 concurrent API requests."
+]
